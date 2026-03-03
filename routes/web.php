@@ -24,9 +24,16 @@ Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
 |--------------------------------------------------------------------------
 */
 Route::get('/kalkulator', [MathController::class, 'index'])->name('math.index');
+Route::get('/zscore', [MathController::class, 'zscore'])->name('math.zscore');
+// --- Fitur Aritmatika & Kalkulator Lain ---
 Route::post('/arithmetic', [MathController::class, 'arithmetic'])->name('math.arithmetic');
 Route::post('/equation', [MathController::class, 'equation'])->name('math.equation');
 Route::post('/geometry', [MathController::class, 'geometry'])->name('math.geometry');
+
+// --- Fitur Altman Z-Score ---
+// Gabungkan agar menggunakan satu standar penamaan URL (z-score)
+Route::get('/z-score', [MathController::class, 'showZScore'])->name('math.zscore');
+Route::post('/z-score/calculate', [MathController::class, 'calculateZScore'])->name('math.calculate_zscore');
 
 /*
 |--------------------------------------------------------------------------

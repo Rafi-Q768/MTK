@@ -16,7 +16,7 @@
 <body class="bg-gray-50 min-h-screen flex flex-col">
 <nav class="bg-white border-b border-gray-200 py-4 shadow-sm">
     <div class="container mx-auto px-6 flex justify-between items-center">
-        <a href="{{ route('math.index') }}" class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+        <a href="{{ route('math.zscore') }}" class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
             MathEngine
         </a>
         <div class="space-x-4 font-medium flex items-center">
@@ -29,7 +29,7 @@
                 </a>
             @endauth
 
-            <a href="{{ route('math.index') }}" class="text-gray-600 hover:text-blue-600">Hitung</a>
+            <a href="{{ route('math.zscore') }}" class="text-gray-600 hover:text-blue-600">Hitung</a>
             <a href="{{ route('math.report') }}" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Laporan</a>
         </div>
     </div>
